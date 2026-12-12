@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+# Design preview
+Sitemap: https://rgwebd.github.io/dunning-premier-landscape-v2-preview/sitemap.xml
